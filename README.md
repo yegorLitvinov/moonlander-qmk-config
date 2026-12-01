@@ -34,7 +34,7 @@ Positions below run left to right as you look down at the keyboard.
 | Side | Three narrow keys | Red key above them |
 | --- | --- | --- |
 | Left | One-shot Shift · Command · Alt | Backspace |
-| Right | Unassigned · Right Control · Space | Enter |
+| Right | Right Alt · Right Control · Space | Enter |
 
 Tap Shift to capitalize the next letter, or hold it as a regular Shift. A
 one-shot Shift is canceled by any key that is not a letter (language keys
