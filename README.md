@@ -94,8 +94,9 @@ Hold either **bottom-row key under V or M**. The layer stays active while at
 least one of the two keys is held.
 
 On the left, Q/W/E/R/T, A/S/D/F/G, and Z/X/C/V send their letters with
-Cmd + Ctrl + Alt. B sends Cmd + Shift + 5. The top-left key runs the
-`hello_kotify` macro.
+Cmd + Ctrl + Alt. Q opens QuickTime Player. Z opens Keymapp. B sends Cmd + Shift + 5. The top-left key runs the
+`hello_kotify` macro. The `~` key sends Cmd + `` ` `` to switch between
+windows of the current app.
 
 Navigation and media controls are on the right half.
 
@@ -152,7 +153,7 @@ half.
 | O / P | Previous/next RGB effect |
 | H / L | Shorter/longer duration for the selected Heatmap or Quick Fade effect |
 | J / K | Narrower/wider Quick Fade spread |
-| Key left of the top-right key | Flash with Keymapp: open it (Cmd + Ctrl + Alt + Q), select `moonlander-reva.bin`, then enter bootloader mode |
+| Key left of the top-right key | Flash with Keymapp: open it (Cmd + Ctrl + Alt + Z), select `moonlander-reva.bin`, then enter bootloader mode |
 | Top-right key | Enter bootloader mode for flashing |
 
 Other main-body keys do nothing on System.
