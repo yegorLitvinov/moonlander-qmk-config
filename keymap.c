@@ -193,6 +193,7 @@ enum combos {
     THUMB_SHIFT_ENTER,
     THUMB_COMMAND_ENTER,
     THUMB_WORD_DELETE,
+    THUMB_FORWARD_DELETE,
 };
 
 const uint16_t PROGMEM ha_combo[] = {KC_U, KC_I, COMBO_END};
@@ -207,6 +208,7 @@ const uint16_t PROGMEM backslash_combo[] = {KC_SLSH, UNUSED_E, COMBO_END};
 const uint16_t PROGMEM thumb_shift_enter_combo[] = {KC_SPC, KC_ENT, COMBO_END};
 const uint16_t PROGMEM thumb_command_enter_combo[] = {KC_RCTL, KC_ENT, COMBO_END};
 const uint16_t PROGMEM thumb_word_delete_combo[] = {OSM(MOD_LSFT), KC_BSPC, COMBO_END};
+const uint16_t PROGMEM thumb_forward_delete_combo[] = {OSM(MOD_LSFT), KC_LGUI, KC_BSPC, COMBO_END};
 
 combo_t key_combos[] = {
     [CYRILLIC_HA] = COMBO(ha_combo, RU_HA),
@@ -221,6 +223,7 @@ combo_t key_combos[] = {
     [THUMB_SHIFT_ENTER] = COMBO_ACTION(thumb_shift_enter_combo),
     [THUMB_COMMAND_ENTER] = COMBO_ACTION(thumb_command_enter_combo),
     [THUMB_WORD_DELETE] = COMBO_ACTION(thumb_word_delete_combo),
+    [THUMB_FORWARD_DELETE] = COMBO(thumb_forward_delete_combo, KC_DEL),
 };
 
 static void tap_punctuation_space(uint8_t punctuation) {
@@ -267,6 +270,7 @@ bool combo_should_trigger(uint16_t combo_index, combo_t *combo, uint16_t keycode
     case THUMB_SHIFT_ENTER:
     case THUMB_COMMAND_ENTER:
     case THUMB_WORD_DELETE:
+    case THUMB_FORWARD_DELETE:
         return true;
     }
     const uint8_t layer = get_highest_layer(layer_state | default_layer_state);

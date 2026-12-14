@@ -43,11 +43,12 @@ excepted) and after 3 seconds.
 | Thumb keys pressed together | Output |
 | --- | --- |
 | Left Shift + Backspace | Alt + Backspace (delete a word) |
+| Left Shift + Command + Backspace | Delete (forward delete) |
 | Space + Enter | Shift + Enter |
 | Right Control + Enter | Command + Enter |
 
-The Enter and word-delete combos use nearby keys on the same thumb cluster.
-Press each pair within 40 ms to send a single tap outside Piano.
+The Enter and delete combos use nearby keys on the same thumb cluster.
+Press the keys of each combo within 40 ms to send a single tap outside Piano.
 
 ## Base layers
 
