@@ -29,6 +29,7 @@ enum custom_keycodes {
     LANG_RU,
     HELLO_KOTIFY,
     FLASH_KEYMAPP,
+    TOGGLE_VPN,
     HOLD_LOCK,
     UNUSED_E,
 #define X(name) EN_##name,

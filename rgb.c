@@ -239,7 +239,7 @@ static enum key_role key_role(uint16_t keycode, uint8_t source_layer) {
     if (is_english_symbol(keycode) || keycode == COMMA_SPACE) {
         return SYMBOL;
     }
-    if (keycode == HELLO_KOTIFY) {
+    if (keycode == HELLO_KOTIFY || keycode == TOGGLE_VPN) {
         return SHORTCUT;
     }
     if (keycode == HOLD_LOCK || keycode == FLASH_KEYMAPP || keycode == QK_BOOTLOADER || IS_RGB_MATRIX_KEYCODE(keycode) ||

@@ -63,6 +63,7 @@ with an unassigned key, underscore, and minus.
 | Right of `:` | `@` |
 | Top-row comma | Comma followed by a space. With a modifier, acts as a regular comma key. |
 | Right of M | Plain comma in English, Б in Russian |
+| Inner key right of T | Toggle VPN: open the app on Cmd + Ctrl + Alt + T, press Space, then Cmd + Tab back |
 | Inner key right of G | Ctrl + B |
 | Top-right key | Hold for one second to send Cmd + Ctrl + Q (lock macOS) |
 
