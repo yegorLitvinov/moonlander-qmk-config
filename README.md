@@ -96,6 +96,7 @@ Hold either **bottom-row key under V or M**. The layer stays active while at
 least one of the two keys is held.
 
 On the left, Q/W/E/R/T, A/S/D/F/G, and Z/X/C/V send their letters with
+Cmd + Ctrl + Alt. The top-row keys above `_ - . , :` send 1 to 5 with
 Cmd + Ctrl + Alt. Q opens QuickTime Player. Z opens Keymapp. B sends Cmd + Shift + 5. The top-left key runs the
 `hello_kotify` macro. The `~` key sends Cmd + `` ` `` to switch between
 windows of the current app.
