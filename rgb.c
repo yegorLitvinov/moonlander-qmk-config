@@ -302,10 +302,13 @@ static enum finger key_finger(keypos_t key) {
     if (keymap_key_to_keycode(EN_BASE, key) == APP_NAV_KEY) {
         return THUMB;
     }
-    if ((key.row == 0 && key.col == 0) || (key.row == MATRIX_ROWS / 2 && key.col == MATRIX_COLS - 1)) {
+    const bool        right  = key.row >= MATRIX_ROWS / 2;
+    const enum finger finger = finger_columns[right][key.col];
+    // The ring finger reaches the top-row pinky keys, including _ and ).
+    if (finger == PINKY && key.row == (right ? MATRIX_ROWS / 2 : 0)) {
         return RING;
     }
-    return finger_columns[key.row >= MATRIX_ROWS / 2][key.col];
+    return finger;
 }
 
 void render_finger_zones(uint8_t led_min, uint8_t led_max) {

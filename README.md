@@ -182,7 +182,7 @@ Hold System and use **O / P** to cycle backward / forward through four modes:
 | Key roles (default) | On English and Russian, key colors show their actions and layer buttons show their target colors. On other layers, keys with an explicit action show the layer color. |
 | Heatmap | Repeated presses build brightness and move the key's color from blue through green to red. A single press fades in about 1.6 seconds by default. |
 | Quick fade | Each press lights the key and nearby keys for up to 650 ms by default. The farther a key is from the press, the dimmer it gets. Repeated presses restart the fade without building brightness. |
-| Finger zones | Fixed colors by finger. The outer top corners use ring finger colors and both App-Nav keys use the thumb color. |
+| Finger zones | Fixed colors by finger. The top-row pinky keys, including `_` and `)`, use ring finger colors and both App-Nav keys use the thumb color. |
 
 Quick fade uses the active layer's color. Finger zones use a fixed RGB palette.
 
