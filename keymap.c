@@ -389,14 +389,14 @@ static void flash_keymapp(void) {
     reset_keyboard();
 }
 
-// Opens the VPN app, toggles the connection with Space, and returns to the previous app.
+// Opens the VPN app, toggles the connection with Space, then hides the app to return to the previous one.
 static void toggle_vpn(void) {
     const saved_mods_t mods = save_and_clear_mods();
     tap_code16(APP(KC_T));
     // The keyboard cannot see which window is focused, so give the app time to come forward.
     wait_ms(300);
     tap_code(KC_SPC);
-    tap_code16(LGUI(KC_TAB));
+    tap_code16(LGUI(KC_H));
     restore_mods(mods);
 }
 
